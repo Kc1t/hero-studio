@@ -1,0 +1,4 @@
+.env.local
+geradas/
+heroes.json
+node_modules/
