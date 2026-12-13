@@ -1,5 +1,11 @@
 # Hero Studio
 
+[![Como Usar a Higgsfield API Sem Assinatura](https://i.ytimg.com/vi/-hlhRKRuNY0/hqdefault.jpg)](https://www.youtube.com/watch?v=-hlhRKRuNY0)
+
+**Vídeo:** [Como Usar a Higgsfield API Sem Assinatura](https://www.youtube.com/watch?v=-hlhRKRuNY0)
+
+por Kauã Miguel · [kc1t.com](https://kc1t.com) · [YouTube @kc_1t](https://www.youtube.com/@kc_1t)
+
 Gerador de hero de landing page com a [Higgsfield API](https://open.higgsfield.ai): você descreve o fundo, confere o preço no `/estimate` e gera a imagem ou o vídeo em loop.
 
 Um `index.html` e um `server.mjs`, sem dependência e sem build.
